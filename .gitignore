@@ -1,0 +1,15 @@
+# Archivos y carpetas de CLion
+.idea/
+cmake-build-*/
+
+# Archivos de compilación
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# Otros archivos temporales
+*.log
